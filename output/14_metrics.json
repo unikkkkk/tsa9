@@ -1,0 +1,186 @@
+{
+  "hw_params": {
+    "trend": "add",
+    "damped_trend": true,
+    "seasonal": "mul",
+    "seasonal_periods": 12
+  },
+  "train_period": [
+    "2005-01",
+    "2019-12"
+  ],
+  "test_period": [
+    "2020-01",
+    "2021-12"
+  ],
+  "test": {
+    "base": {
+      "country_mape": 5.429,
+      "country_rmse": 1737.0,
+      "regions_mean_mape": 9.615,
+      "regions_median_mape": 8.483,
+      "regions_better_than_bu": null,
+      "coherence_max_abs": 149.535757
+    },
+    "BU": {
+      "country_mape": 5.566,
+      "country_rmse": 1761.2,
+      "regions_mean_mape": 9.615,
+      "regions_median_mape": 8.483,
+      "regions_better_than_bu": null,
+      "coherence_max_abs": 0.0
+    },
+    "TD": {
+      "country_mape": 5.429,
+      "country_rmse": 1737.0,
+      "regions_mean_mape": 9.7,
+      "regions_median_mape": 8.481,
+      "regions_better_than_bu": 12,
+      "coherence_max_abs": 0.0
+    },
+    "TD_full": {
+      "country_mape": 5.429,
+      "country_rmse": 1737.0,
+      "regions_mean_mape": 19.927,
+      "regions_median_mape": 9.932,
+      "regions_better_than_bu": 8,
+      "coherence_max_abs": 0.0
+    }
+  },
+  "td_start": "2015-01",
+  "proportions": {
+    "Київ": {
+      "post_break": 0.09694,
+      "full": 0.07736,
+      "test_share": 0.10661
+    },
+    "Дніпропетровська": {
+      "post_break": 0.07654,
+      "full": 0.07646,
+      "test_share": 0.07219
+    },
+    "Донецька": {
+      "post_break": 0.04661,
+      "full": 0.07395,
+      "test_share": 0.03744
+    },
+    "Львівська": {
+      "post_break": 0.06891,
+      "full": 0.06435,
+      "test_share": 0.07175
+    },
+    "Одеська": {
+      "post_break": 0.06775,
+      "full": 0.06288,
+      "test_share": 0.07045
+    },
+    "Харківська": {
+      "post_break": 0.05951,
+      "full": 0.05729,
+      "test_share": 0.05697
+    },
+    "Київська": {
+      "post_break": 0.04705,
+      "full": 0.04375,
+      "test_share": 0.04746
+    },
+    "Закарпатська": {
+      "post_break": 0.04083,
+      "full": 0.03922,
+      "test_share": 0.04622
+    },
+    "Запорізька": {
+      "post_break": 0.03875,
+      "full": 0.03881,
+      "test_share": 0.03554
+    },
+    "Вінницька": {
+      "post_break": 0.03875,
+      "full": 0.0378,
+      "test_share": 0.03893
+    },
+    "Рівненська": {
+      "post_break": 0.03956,
+      "full": 0.03739,
+      "test_share": 0.04219
+    },
+    "Івано-Франківська": {
+      "post_break": 0.03769,
+      "full": 0.03632,
+      "test_share": 0.03951
+    },
+    "Луганська": {
+      "post_break": 0.01575,
+      "full": 0.03377,
+      "test_share": 0.01303
+    },
+    "Волинська": {
+      "post_break": 0.03307,
+      "full": 0.03193,
+      "test_share": 0.0359
+    },
+    "Житомирська": {
+      "post_break": 0.03214,
+      "full": 0.03174,
+      "test_share": 0.03129
+    },
+    "Хмельницька": {
+      "post_break": 0.03226,
+      "full": 0.03121,
+      "test_share": 0.0325
+    },
+    "Полтавська": {
+      "post_break": 0.03086,
+      "full": 0.03047,
+      "test_share": 0.02952
+    },
+    "Миколаївська": {
+      "post_break": 0.02719,
+      "full": 0.02734,
+      "test_share": 0.02593
+    },
+    "Херсонська": {
+      "post_break": 0.02724,
+      "full": 0.02629,
+      "test_share": 0.02611
+    },
+    "Черкаська": {
+      "post_break": 0.0263,
+      "full": 0.02618,
+      "test_share": 0.02484
+    },
+    "Тернопільська": {
+      "post_break": 0.02556,
+      "full": 0.02558,
+      "test_share": 0.02674
+    },
+    "Чернівецька": {
+      "post_break": 0.02604,
+      "full": 0.02439,
+      "test_share": 0.02817
+    },
+    "Сумська": {
+      "post_break": 0.02207,
+      "full": 0.02223,
+      "test_share": 0.02031
+    },
+    "Кіровоградська": {
+      "post_break": 0.0217,
+      "full": 0.02214,
+      "test_share": 0.02048
+    },
+    "Чернігівська": {
+      "post_break": 0.02092,
+      "full": 0.02112,
+      "test_share": 0.01992
+    }
+  },
+  "bu_hts_vs_numpy_max_abs": 1.0913936421275139e-11,
+  "forecast_country": {
+    "fact_2021": 271983,
+    "BU_2022": 259873,
+    "BU_2023": 249999,
+    "TD_2022": 258052,
+    "TD_2023": 246383
+  }
+}
